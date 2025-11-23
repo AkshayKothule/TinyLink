@@ -1,0 +1,15 @@
+.myheader{ 
+    padding-left:300px;
+   position:relative
+
+
+}
+
+.myfooter{
+    position:fixed ;
+    bottom:0;
+    border:2px solid red;
+    border-radius: 20px;
+    
+} 
+
